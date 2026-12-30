@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.3](https://github.com/renaudcepre/apte/compare/apte-v0.3.2...apte-v0.3.3) (2026-12-30)
+
+
+### Features
+
+* **evals:** check requires_expected before running the task ([#160](https://github.com/renaudcepre/apte/issues/160)) ([bf52a5a](https://github.com/renaudcepre/apte/commit/bf52a5a2b361b891c11460d0e3970d493de5e50b)), refs [#127](https://github.com/renaudcepre/apte/issues/127)
+* **evals:** check requires_expected before running the task ([#162](https://github.com/renaudcepre/apte/issues/162)) ([5abbef3](https://github.com/renaudcepre/apte/commit/5abbef30e867fec4643f14a15225823c20b1f72a)), refs [#127](https://github.com/renaudcepre/apte/issues/127)
+* **evals:** native repeat=N per case ([#163](https://github.com/renaudcepre/apte/issues/163)) ([225c454](https://github.com/renaudcepre/apte/commit/225c4540effbc40e0d5b950ead72ea686d1403c5)), refs [#157](https://github.com/renaudcepre/apte/issues/157)
+
+
+### Bug Fixes
+
+* **types:** satisfy mypy 2.5 no-any-return checks ([#164](https://github.com/renaudcepre/apte/issues/164)) ([49fe592](https://github.com/renaudcepre/apte/commit/49fe592f3337a5b7aeec7f6bc64366a5f9b02d9e))
+
 ## [0.3.2](https://github.com/renaudcepre/apte/compare/apte-v0.3.1...apte-v0.3.2) (2026-08-29)
 
 
