@@ -159,8 +159,12 @@ def collect_tests(  # noqa: PLR0913 - public API with many optional params
             session.register_plugin(instance)
 
     collector = Collector()
-    items = collector.collect(session)
-    return asyncio.run(session.events.emit_and_collect(Event.COLLECTION_FINISH, items))
+    items: list[TestItem] = asyncio.run(
+        session.events.emit_and_collect(
+            Event.COLLECTION_FINISH, collector.collect(session)
+        )
+    )
+    return items
 
 
 def list_tags(session: ApteSession) -> set[str]:
