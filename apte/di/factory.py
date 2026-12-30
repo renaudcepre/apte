@@ -67,7 +67,7 @@ class FixtureFactory(Generic[T]):
         try:
             if is_generator_like(self._fixture.func):
                 return await self._execute_generator(all_kwargs)
-            return await ensure_async(self._fixture.func, **all_kwargs)
+            return cast("T", await ensure_async(self._fixture.func, **all_kwargs))
         except Exception as exc:
             raise FixtureError(self._fixture_name, exc) from exc
 
