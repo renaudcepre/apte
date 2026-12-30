@@ -11,7 +11,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Features
 
 * **evals:** check requires_expected before running the task ([#160](https://github.com/renaudcepre/apte/issues/160)) ([bf52a5a](https://github.com/renaudcepre/apte/commit/bf52a5a2b361b891c11460d0e3970d493de5e50b)), refs [#127](https://github.com/renaudcepre/apte/issues/127)
-* **evals:** check requires_expected before running the task ([#162](https://github.com/renaudcepre/apte/issues/162)) ([5abbef3](https://github.com/renaudcepre/apte/commit/5abbef30e867fec4643f14a15225823c20b1f72a)), refs [#127](https://github.com/renaudcepre/apte/issues/127)
 * **evals:** native repeat=N per case ([#163](https://github.com/renaudcepre/apte/issues/163)) ([225c454](https://github.com/renaudcepre/apte/commit/225c4540effbc40e0d5b950ead72ea686d1403c5)), refs [#157](https://github.com/renaudcepre/apte/issues/157)
 
 
